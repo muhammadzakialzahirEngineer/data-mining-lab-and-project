@@ -1,8 +1,0 @@
-.ipynb_checkpoints/
-__pycache__/
-*.pyc
-.venv/
-.DS_Store
-flagged/
-gradio_cached_examples/
-*.gz

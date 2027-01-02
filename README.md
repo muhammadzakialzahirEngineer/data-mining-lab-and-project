@@ -11,12 +11,12 @@ This repository collects the lab assignments and course projects of a Machine Le
 
 | Course | Project | Technique | Data | Notebook |
 |---|---|---|---|---|
-| 1 | [Disease dataset EDA and classification](Project%20Course%20%5B1%5D) | EDA, hypothesis tests, Logistic Regression / Random Forest / Gradient Boosting | 101 patient records (included) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B1%5D/Analisis_Zaki_Dataset_Penyakit.ipynb) |
-| 2 | [Diamond price prediction](Project%20Course%20%5B2%5D) | Linear regression: log transforms, polynomial + Ridge / Lasso | Diamonds, 53,940 rows (loaded from URL) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B2%5D/diamond_price_regression.ipynb) |
-| 3 | [Cloud server status classification](Project%20Course%20%5B3%5D) | Supervised classification: KNN, SVM, Decision Tree | 600 server telemetry records (included) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B3%5D/server_status_classification.ipynb) |
-| 4 | [Wine segmentation](Project%20Course%20%5B4%5D) | Unsupervised: K-Means, Ward, Gaussian Mixture, DBSCAN, PCA | UCI Wine (built into scikit-learn) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B4%5D/wine_segmentation.ipynb) |
-| 5 | [Fashion product categorisation](Project%20Course%20%5B5%5D) | Deep learning (Keras): MLP vs. CNN vs. CNN + BatchNorm + Dropout | Fashion-MNIST (downloaded automatically) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B5%5D/fashion_deep_learning.ipynb) |
-| 6 | [Online course recommender](Project%20Course%20%5B6%5D) | Content-based, clustering, KNN, NMF, neural embeddings | Course dataset (not redistributed) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B6%5D/course_recommender.ipynb) |
+| 1 | [Disease dataset EDA and classification](Project%20Course%20%5B1%5D%20Exploratory%20Data%20Analysis%20for%20Machine%20Learning) | EDA, hypothesis tests, Logistic Regression / Random Forest / Gradient Boosting | 101 patient records (included) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B1%5D%20Exploratory%20Data%20Analysis%20for%20Machine%20Learning/Analisis_Zaki_Dataset_Penyakit.ipynb) |
+| 2 | [Diamond price prediction](Project%20Course%20%5B2%5D%20Supervised%20Machine%20Learning%20Regression) | Linear regression: log transforms, polynomial + Ridge / Lasso | Diamonds, 53,940 rows (loaded from URL) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B2%5D%20Supervised%20Machine%20Learning%20Regression/diamond_price_regression.ipynb) |
+| 3 | [Cloud server status classification](Project%20Course%20%5B3%5D%20Supervised%20Machine%20Learning%20Classification) | Supervised classification: KNN, SVM, Decision Tree | 600 server telemetry records (included) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B3%5D%20Supervised%20Machine%20Learning%20Classification/server_status_classification.ipynb) |
+| 4 | [Wine segmentation](Project%20Course%20%5B4%5D%20Unsupervised%20Machine%20Learning) | Unsupervised: K-Means, Ward, Gaussian Mixture, DBSCAN, PCA | UCI Wine (built into scikit-learn) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B4%5D%20Unsupervised%20Machine%20Learning/wine_segmentation.ipynb) |
+| 5 | [Fashion product categorisation](Project%20Course%20%5B5%5D%20Deep%20Learning%20and%20Reinforcement%20Learning) | Deep learning (Keras): MLP vs. CNN vs. CNN + BatchNorm + Dropout | Fashion-MNIST (downloaded automatically) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B5%5D%20Deep%20Learning%20and%20Reinforcement%20Learning/fashion_deep_learning.ipynb) |
+| 6 | [Online course recommender](Project%20Course%20%5B6%5D%20Machine%20Learning%20Capstone) | Content-based, clustering, KNN, NMF, neural embeddings | Course dataset (not redistributed) | [Open in Colab](https://colab.research.google.com/github/muhammadzakialzahirEngineer/data-mining-lab-and-project/blob/main/Project%20Course%20%5B6%5D%20Machine%20Learning%20Capstone/course_recommender.ipynb) |
 
 ## 🏆 Headline results
 
@@ -37,7 +37,7 @@ Screenshots captured from the apps running from the notebooks.
 
 | Course 1: disease classifier | Course 3: server status | Course 4: wine segment | Course 5: fashion classifier |
 |---|---|---|---|
-| <img src="Project%20Course%20%5B1%5D/assets/gradio_prediksi.png" width="240"> | <img src="Project%20Course%20%5B3%5D/assets/gradio_prediksi_tunggal.png" width="240"> | <img src="Project%20Course%20%5B4%5D/assets/gradio_wine_segment.png" width="240"> | <img src="Project%20Course%20%5B5%5D/assets/gradio_fashion_sneaker.png" width="240"> |
+| <img src="Project%20Course%20%5B1%5D%20Exploratory%20Data%20Analysis%20for%20Machine%20Learning/assets/gradio_prediksi.png" width="240"> | <img src="Project%20Course%20%5B3%5D%20Supervised%20Machine%20Learning%20Classification/assets/gradio_prediksi_tunggal.png" width="240"> | <img src="Project%20Course%20%5B4%5D%20Unsupervised%20Machine%20Learning/assets/gradio_wine_segment.png" width="240"> | <img src="Project%20Course%20%5B5%5D%20Deep%20Learning%20and%20Reinforcement%20Learning/assets/gradio_fashion_sneaker.png" width="240"> |
 
 Course 2 is a pure regression analysis without a web app. Course 6 includes a recommender app as well. Its screenshot is not included because the notebook needs the course dataset to run.
 
@@ -46,12 +46,12 @@ Course 2 is a pure regression analysis without a web app. Course 6 includes a re
 ```
 .
 ├── README.md
-├── Project Course [1]/     Analisis_Zaki_Dataset_Penyakit.ipynb, dataset_penyakit*.csv, model_penyakit.joblib, meta_model.json, assets/
-├── Project Course [2]/     diamond_price_regression.ipynb
-├── Project Course [3]/     server_status_classification.ipynb, data/, models/, assets/, report/
-├── Project Course [4]/     wine_segmentation.ipynb, assets/, report/
-├── Project Course [5]/     fashion_deep_learning.ipynb, models/, results/, examples/, assets/, report/
-└── Project Course [6]/     course_recommender.ipynb, data/ (schema only), tools/, report/
+├── Project Course [1] Exploratory Data Analysis for Machine Learning/     Analisis_Zaki_Dataset_Penyakit.ipynb, dataset_penyakit*.csv, model_penyakit.joblib, meta_model.json, assets/
+├── Project Course [2] Supervised Machine Learning Regression/     diamond_price_regression.ipynb
+├── Project Course [3] Supervised Machine Learning Classification/     server_status_classification.ipynb, data/, models/, assets/, report/
+├── Project Course [4] Unsupervised Machine Learning/     wine_segmentation.ipynb, assets/, report/
+├── Project Course [5] Deep Learning and Reinforcement Learning/     fashion_deep_learning.ipynb, models/, results/, examples/, assets/, report/
+└── Project Course [6] Machine Learning Capstone/     course_recommender.ipynb, data/ (schema only), tools/, report/
 ```
 
 ## 🚀 Getting started
@@ -73,7 +73,7 @@ Python, pandas, NumPy, SciPy, scikit-learn, TensorFlow/Keras, scikit-surprise, g
 
 ## 📝 Notes
 - All notebooks use fixed random seeds. Tested with Python 3.12, scikit-learn 1.9, TensorFlow 2.22 and Gradio 6.34.
-- Courses 1 to 5 are committed with their outputs, so results can be read directly on GitHub. Course 6 is committed without outputs: add the dataset (see [its data README](Project%20Course%20%5B6%5D/data/README.md)) and run it to reproduce.
+- Courses 1 to 5 are committed with their outputs, so results can be read directly on GitHub. Course 6 is committed without outputs: add the dataset (see [its data README](Project%20Course%20%5B6%5D%20Machine%20Learning%20Capstone/data/README.md)) and run it to reproduce.
 - The models are decision-support tools, and each project README lists its limitations.
 
 ## 👤 Author
